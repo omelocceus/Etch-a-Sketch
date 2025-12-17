@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etch-a-Sketch Retro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ETCH-A-SKETCH</h1>
+            <p class="subtitle">Draw by hovering over squares</p>
+        </header>
+
+        <div class="main">
+            <div class="controls">
+                <div class="control-group">
+                    <h2>Grid Size</h2>
+                    <div class="slider-container">
+                        <div class="size-display">16 x 16</div>
+                        <input type="range" min="4" max="64" value="16" step="4" id="gridSlider">
+                    </div>
+                    <button id="resizeBtn" class="btn">Resize Grid</button>
+                </div>
+
+                <div class="control-group">
+                    <h2>Drawing Color</h2>
+                    <div class="colors">
+                        <div class="color active" data-color="#000000" style="background:#000000"></div>
+                        <div class="color" data-color="#FF0000" style="background:#FF0000"></div>
+                        <div class="color" data-color="#0000FF" style="background:#0000FF"></div>
+                        <div class="color" data-color="#008000" style="background:#008000"></div>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h2>Tools</h2>
+                    <button id="clearBtn" class="btn">Clear Grid</button>
+                    <button id="rainbowBtn" class="btn">Rainbow Mode</button>
+                </div>
+            </div>
+
+            <div class="drawing-area">
+                <div class="grid-container">
+                    <div class="grid" id="grid"></div>
+                </div>
+                <p class="hint">Hover over the squares to draw</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Move mouse to draw • Drag to draw continuously</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
